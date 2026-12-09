@@ -1,5 +1,5 @@
 Applied AI Solutions for Business and Technology<br>
-Alekhya Akki<br>
+Naidu Alekya<br>
 <br>
 Reflection<br>
 Across this course I moved from reviewing core machine learning concepts to building and evaluating models for classification, support vector machines, decision trees, dimensionality reduction, neural networks, and natural language processing. I learned to clean and prepare data, choose appropriate models, tune them, evaluate results, and visualize findings in a way that supports business decisions.<br>
